@@ -1,0 +1,9 @@
+{
+  "pages": [
+    "pages/game/game"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "backgroundColor": "#f8f4ef"
+  }
+}

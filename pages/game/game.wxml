@@ -1,0 +1,5 @@
+<canvas type="2d" id="gameCanvas"
+  style="position:fixed;top:0;left:0;width:100%;height:100%;display:block;"
+  bindtouchstart="onTouchStart"
+  disable-scroll="true">
+</canvas>
